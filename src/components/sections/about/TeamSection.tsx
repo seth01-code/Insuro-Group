@@ -4,7 +4,7 @@ import { FaLinkedinIn, FaXTwitter } from "react-icons/fa6";
 const team = [
   {
     initials: "IW",
-    name: "Isoko Walter",
+    name: "Iroegbu Williams",
     role: "Founder & Group CEO",
     bio: "Visionary leader driving Insuro Africa Group's pan-African expansion strategy across logistics, technology, real estate, finance, and insurance.",
     gradient: "linear-gradient(135deg, #1A3A8F, #4A9FE8)",
@@ -18,7 +18,7 @@ const team = [
   },
   {
     initials: "IS",
-    name: "Ikhielea Seth",
+    name: "Ifeanyi Sanni",
     role: "Chief Technology Officer",
     bio: "Technology architect leading the digital infrastructure strategy across all business units — ensuring every subsidiary is built tech-first.",
     gradient: "linear-gradient(135deg, #4A9FE8, #7DBFF0)",

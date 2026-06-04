@@ -9,7 +9,7 @@ const contactInfo = [
   {
     icon: MapPin,
     label: "Headquarters",
-    value: "Lagos, Nigeria",
+    value: "4th Avenue Setraco Gwarimpa, FCT Abuja, Nigeria",
     sub: "Pan-African Operations",
   },
   {
@@ -21,7 +21,7 @@ const contactInfo = [
   {
     icon: Phone,
     label: "Call Us",
-    value: "+234 000 000 0000",
+    value: "+2347059859392",
     sub: "Mon – Fri, 9am – 6pm WAT",
   },
 ];
