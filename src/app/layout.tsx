@@ -5,6 +5,7 @@ import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
+import PageLoader from "@/components/layout/PageLoader";
 
 const syne = Syne({
   subsets: ["latin"],
@@ -21,7 +22,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://insuro.africa"),
+  metadataBase: new URL("https://www.insuro.africa"),
 
   title: {
     default: "Insuro Africa Group",
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "Insuro Africa",
-      url: "https://insuro.africa",
+      url: "https://www.insuro.africa",
     },
   ],
 
@@ -67,7 +68,7 @@ export const metadata: Metadata = {
   },
 
   alternates: {
-    canonical: "https://insuro.africa",
+    canonical: "https://www.insuro.africa",
   },
 
   openGraph: {
@@ -75,7 +76,7 @@ export const metadata: Metadata = {
     description:
       "Building the systems powering Africa through logistics, technology, real estate, financial services, and insurance.",
 
-    url: "https://insuro.africa",
+    url: "https://www.insuro.africa",
     siteName: "Insuro Africa",
 
     images: [
@@ -137,8 +138,8 @@ export default function RootLayout({
             "@context": "https://schema.org",
             "@type": "Organization",
             name: "Insuro Africa Group",
-            url: "https://insuro.africa",
-            logo: "https://insuro.africa/logo.png",
+            url: "https://www.insuro.africa",
+            logo: "https://www.insuro.africa/logo.png",
             description: "Pan-African technology and infrastructure group.",
             sameAs: [
               "https://linkedin.com/company/insuro-africa",
@@ -149,6 +150,7 @@ export default function RootLayout({
       />
       <body style={{ fontFamily: "var(--font-dm), DM Sans, sans-serif" }}>
         <ThemeProvider>
+          <PageLoader />
           <Navbar />
           <main>{children}</main>
           <Footer />
