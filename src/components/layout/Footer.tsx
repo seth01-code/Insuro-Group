@@ -30,7 +30,7 @@ export default function Footer() {
               critical sectors — logistics, technology, real estate, finance, and insurance.
             </p>
             <p className="text-xs font-semibold" style={{ color: "var(--text-muted)" }}>
-              Lagos, Nigeria · Pan-African
+              Abuja, Nigeria · Pan-African
             </p>
           </div>
 
