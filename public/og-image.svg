@@ -1,0 +1,67 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051B65"/>
+      <stop offset="100%" stop-color="#0B56D0"/>
+    </linearGradient>
+
+    <linearGradient id="shield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B56D0"/>
+      <stop offset="100%" stop-color="#063DA0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+
+  <!-- Shield -->
+  <path
+    d="M220 120L380 195V315C380 420 315 500 220 540C125 500 60 420 60 315V195L220 120Z"
+    fill="url(#shield)"
+  />
+
+  <!-- Nodes -->
+  <circle cx="220" cy="235" r="16" fill="white"/>
+  <circle cx="160" cy="340" r="16" fill="white"/>
+  <circle cx="280" cy="340" r="16" fill="white"/>
+
+  <path
+    d="M220 235L160 340H280L220 235Z"
+    fill="none"
+    stroke="white"
+    stroke-width="10"
+  />
+
+  <!-- Brand -->
+  <text
+    x="460"
+    y="260"
+    fill="white"
+    font-size="96"
+    font-family="Arial, Helvetica, sans-serif"
+    font-weight="700"
+  >
+    INSURO
+  </text>
+
+  <text
+    x="460"
+    y="350"
+    fill="#66B7FF"
+    font-size="52"
+    font-family="Arial, Helvetica, sans-serif"
+    letter-spacing="12"
+  >
+    AFRICA
+  </text>
+
+  <text
+    x="460"
+    y="450"
+    fill="#D8E7FF"
+    font-size="32"
+    font-family="Arial, Helvetica, sans-serif"
+  >
+    Building the Systems Powering Africa
+  </text>
+</svg>

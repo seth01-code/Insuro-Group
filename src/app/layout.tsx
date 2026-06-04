@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Syne, DM_Sans } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
@@ -20,12 +21,101 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://insuro.africa"),
+
   title: {
     default: "Insuro Africa Group",
     template: "%s | Insuro Africa Group",
   },
+
   description:
-    "A pan-African technology and infrastructure group building and scaling businesses across logistics, technology, real estate, financial services, and insurance.",
+    "Insuro Africa Group is a pan-African technology and infrastructure company building and scaling businesses across logistics, technology, real estate, financial services, and insurance.",
+
+  keywords: [
+    "Insuro Africa",
+    "African Technology Company",
+    "Pan African Infrastructure",
+    "Logistics Africa",
+    "Insurance Technology",
+    "Real Estate Africa",
+    "Financial Services Africa",
+    "African Innovation",
+    "Technology Infrastructure",
+    "Digital Transformation Africa",
+  ],
+
+  authors: [
+    {
+      name: "Insuro Africa",
+      url: "https://insuro.africa",
+    },
+  ],
+
+  creator: "Insuro Africa",
+  publisher: "Insuro Africa",
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+
+  alternates: {
+    canonical: "https://insuro.africa",
+  },
+
+  openGraph: {
+    title: "Insuro Africa Group",
+    description:
+      "Building the systems powering Africa through logistics, technology, real estate, financial services, and insurance.",
+
+    url: "https://insuro.africa",
+    siteName: "Insuro Africa",
+
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Insuro Africa Group",
+      },
+    ],
+
+    locale: "en_US",
+    type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Insuro Africa Group",
+    description:
+      "Building the systems powering Africa through logistics, technology, real estate, financial services, and insurance.",
+    images: ["/og-image.png"],
+  },
+
+  icons: {
+    icon: [
+      {
+        url: "/favicon.svg",
+        type: "image/svg+xml",
+      },
+      {
+        url: "/favicon.ico",
+      },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
+  },
+
+  manifest: "/site.webmanifest",
+
+  category: "Technology",
 };
 
 export default function RootLayout({
@@ -39,6 +129,24 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${syne.variable} ${dmSans.variable}`}
     >
+      <Script
+        id="organization-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            name: "Insuro Africa Group",
+            url: "https://insuro.africa",
+            logo: "https://insuro.africa/logo.png",
+            description: "Pan-African technology and infrastructure group.",
+            sameAs: [
+              "https://linkedin.com/company/insuro-africa",
+              "https://twitter.com/insuroafrica",
+            ],
+          }),
+        }}
+      />
       <body style={{ fontFamily: "var(--font-dm), DM Sans, sans-serif" }}>
         <ThemeProvider>
           <Navbar />

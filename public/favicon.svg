@@ -1,0 +1,28 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B56D0"/>
+      <stop offset="100%" stop-color="#063DA0"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    d="M256 40L420 120V250C420 360 350 445 256 480C162 445 92 360 92 250V120L256 40Z"
+    fill="url(#shield)"
+  />
+
+  <circle cx="256" cy="180" r="18" fill="white"/>
+
+  <circle cx="196" cy="285" r="18" fill="white"/>
+
+  <circle cx="316" cy="285" r="18" fill="white"/>
+
+  <path
+    d="M256 180L196 285H316L256 180Z"
+    fill="none"
+    stroke="white"
+    stroke-width="12"
+    stroke-linejoin="round"
+  />
+</svg>
